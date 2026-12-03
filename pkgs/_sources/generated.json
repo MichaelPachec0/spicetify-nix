@@ -221,7 +221,7 @@
     },
     "hidePodcastsSrc": {
         "cargoLock": null,
-        "date": "2026-11-01",
+        "date": "2026-12-02",
         "extract": null,
         "name": "hidePodcastsSrc",
         "passthru": null,
@@ -231,13 +231,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "20a4e444b30cc804371ffd56dada43469fc589d1",
-            "sha256": "sha256-oLO2rwnRpcveiHLoo/Hob9iFNSiT+gDBBxMOi8s57Qw=",
+            "rev": "42fef151ee4b48bdf837820478bcb560716d47a2",
+            "sha256": "sha256-O0lONOvxBd2LOi/DjOJCFCsKqgLeNu54eKZDaJArGwQ=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/theRealPadster/spicetify-hide-podcasts"
         },
-        "version": "20a4e444b30cc804371ffd56dada43469fc589d1"
+        "version": "42fef151ee4b48bdf837820478bcb560716d47a2"
     },
     "historySrc": {
         "cargoLock": null,
@@ -341,7 +341,7 @@
     },
     "nameThatTuneSrc": {
         "cargoLock": null,
-        "date": "2026-11-01",
+        "date": "2026-12-01",
         "extract": null,
         "name": "nameThatTuneSrc",
         "passthru": null,
@@ -351,13 +351,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "09242472273a85a23a2fcb5e9d2a8cc6802493cc",
-            "sha256": "sha256-5aGQ7OjoTr/W571jPRGbM9lVCI6YqHAsL3Rpu85gm+E=",
+            "rev": "0870a61457d3a935b2ef53783f8576c01f5cd921",
+            "sha256": "sha256-ZkyttDeDh5aqZZfOJQAb8c3pMRMp3P75xs0WhDbONsc=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/theRealPadster/name-that-tune"
         },
-        "version": "09242472273a85a23a2fcb5e9d2a8cc6802493cc"
+        "version": "0870a61457d3a935b2ef53783f8576c01f5cd921"
     },
     "nordSrc": {
         "cargoLock": null,
