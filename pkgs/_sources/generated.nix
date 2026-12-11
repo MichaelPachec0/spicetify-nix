@@ -274,17 +274,17 @@
   };
   officialSrc = {
     pname = "officialSrc";
-    version = "d981fc30c3ca24b9ce0f34fcdf7011715b3ccad0";
+    version = "1246195f8ea5d3c4d4233643e81422cff7a54c23";
     src = fetchgit {
       url = "https://github.com/spicetify/cli";
-      rev = "d981fc30c3ca24b9ce0f34fcdf7011715b3ccad0";
+      rev = "1246195f8ea5d3c4d4233643e81422cff7a54c23";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-lJ3vBOsCfiM33ZLxXZTL1lJdwHhpsaScMnNblQxUJBk=";
+      sha256 = "sha256-e4JFP3YKqmH6XEMY7lcVn22QWn0u01uEbQhSg/kM1t4=";
     };
-    date = "2026-12-04";
+    date = "2026-12-11";
   };
   officialThemes = {
     pname = "officialThemes";
