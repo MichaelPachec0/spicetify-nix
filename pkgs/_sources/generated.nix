@@ -288,17 +288,17 @@
   };
   officialThemes = {
     pname = "officialThemes";
-    version = "176fdc7b334c3579475edc3f17452bf87f53d51b";
+    version = "d1f603a5d72b4c4850297923f3811b8666e1cb55";
     src = fetchgit {
       url = "https://github.com/spicetify/spicetify-themes";
-      rev = "176fdc7b334c3579475edc3f17452bf87f53d51b";
+      rev = "d1f603a5d72b4c4850297923f3811b8666e1cb55";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-+xfjzCvI9rOV9/t7AkMu6+pn7Y951eLyAeJ/DegB700=";
+      sha256 = "sha256-Z4dzujpROQiVXm0xkcu+Ivnl1YJ3Kbyfn3Wo9G2vP+4=";
     };
-    date = "2026-11-09";
+    date = "2026-12-13";
   };
   omniSrc = {
     pname = "omniSrc";

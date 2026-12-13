@@ -401,7 +401,7 @@
     },
     "officialThemes": {
         "cargoLock": null,
-        "date": "2026-11-09",
+        "date": "2026-12-13",
         "extract": null,
         "name": "officialThemes",
         "passthru": null,
@@ -411,13 +411,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "176fdc7b334c3579475edc3f17452bf87f53d51b",
-            "sha256": "sha256-+xfjzCvI9rOV9/t7AkMu6+pn7Y951eLyAeJ/DegB700=",
+            "rev": "d1f603a5d72b4c4850297923f3811b8666e1cb55",
+            "sha256": "sha256-Z4dzujpROQiVXm0xkcu+Ivnl1YJ3Kbyfn3Wo9G2vP+4=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/spicetify/spicetify-themes"
         },
-        "version": "176fdc7b334c3579475edc3f17452bf87f53d51b"
+        "version": "d1f603a5d72b4c4850297923f3811b8666e1cb55"
     },
     "omniSrc": {
         "cargoLock": null,
