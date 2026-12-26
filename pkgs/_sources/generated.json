@@ -141,7 +141,7 @@
     },
     "defaultDynamicSrc": {
         "cargoLock": null,
-        "date": "2026-12-13",
+        "date": "2026-12-26",
         "extract": null,
         "name": "defaultDynamicSrc",
         "passthru": null,
@@ -151,13 +151,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "cb4893f0ef2ed0b4cfd26e082fb578ff1fe32cc2",
-            "sha256": "sha256-R2VrBP00rLiyErpSf7l0b9btwxuEz88/vGTq/d5CuMw=",
+            "rev": "c40334262e73641908f6ed8aac8816e8e09b5a60",
+            "sha256": "sha256-rXqT8TNAV+BZc8DWRyv/XvTSgH7PcFCDGs+d1g+jJx8=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/JulienMaille/spicetify-dynamic-theme"
         },
-        "version": "cb4893f0ef2ed0b4cfd26e082fb578ff1fe32cc2"
+        "version": "c40334262e73641908f6ed8aac8816e8e09b5a60"
     },
     "eternalJukeboxSrc": {
         "cargoLock": null,
@@ -321,7 +321,7 @@
     },
     "marketplaceSrc": {
         "cargoLock": null,
-        "date": "2026-10-20",
+        "date": "2026-12-26",
         "extract": null,
         "name": "marketplaceSrc",
         "passthru": null,
@@ -331,13 +331,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "6e9d55950e8ebe80799dec2df0a4504df3c6c6d5",
-            "sha256": "sha256-Qf6jK4lR/A2/LHrXywz/agZn4sDROhY3EwxLRmUeLCY=",
+            "rev": "e075a00ca3e1837966863e858c749d33144dc2a4",
+            "sha256": "sha256-6ZpCgxqyYYGoRwxyOs31+i+lO+ZRSZmb+lVr2ZPHPbk=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/spicetify/marketplace"
         },
-        "version": "6e9d55950e8ebe80799dec2df0a4504df3c6c6d5"
+        "version": "e075a00ca3e1837966863e858c749d33144dc2a4"
     },
     "nameThatTuneSrc": {
         "cargoLock": null,

@@ -106,17 +106,17 @@
   };
   defaultDynamicSrc = {
     pname = "defaultDynamicSrc";
-    version = "cb4893f0ef2ed0b4cfd26e082fb578ff1fe32cc2";
+    version = "c40334262e73641908f6ed8aac8816e8e09b5a60";
     src = fetchgit {
       url = "https://github.com/JulienMaille/spicetify-dynamic-theme";
-      rev = "cb4893f0ef2ed0b4cfd26e082fb578ff1fe32cc2";
+      rev = "c40334262e73641908f6ed8aac8816e8e09b5a60";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-R2VrBP00rLiyErpSf7l0b9btwxuEz88/vGTq/d5CuMw=";
+      sha256 = "sha256-rXqT8TNAV+BZc8DWRyv/XvTSgH7PcFCDGs+d1g+jJx8=";
     };
-    date = "2026-12-13";
+    date = "2026-12-26";
   };
   eternalJukeboxSrc = {
     pname = "eternalJukeboxSrc";
@@ -232,17 +232,17 @@
   };
   marketplaceSrc = {
     pname = "marketplaceSrc";
-    version = "6e9d55950e8ebe80799dec2df0a4504df3c6c6d5";
+    version = "e075a00ca3e1837966863e858c749d33144dc2a4";
     src = fetchgit {
       url = "https://github.com/spicetify/marketplace";
-      rev = "6e9d55950e8ebe80799dec2df0a4504df3c6c6d5";
+      rev = "e075a00ca3e1837966863e858c749d33144dc2a4";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Qf6jK4lR/A2/LHrXywz/agZn4sDROhY3EwxLRmUeLCY=";
+      sha256 = "sha256-6ZpCgxqyYYGoRwxyOs31+i+lO+ZRSZmb+lVr2ZPHPbk=";
     };
-    date = "2026-10-20";
+    date = "2026-12-26";
   };
   nameThatTuneSrc = {
     pname = "nameThatTuneSrc";
