@@ -106,17 +106,17 @@
   };
   defaultDynamicSrc = {
     pname = "defaultDynamicSrc";
-    version = "c40334262e73641908f6ed8aac8816e8e09b5a60";
+    version = "a3601291ddbd28fe415d64266fc22a46473dd6bc";
     src = fetchgit {
       url = "https://github.com/JulienMaille/spicetify-dynamic-theme";
-      rev = "c40334262e73641908f6ed8aac8816e8e09b5a60";
+      rev = "a3601291ddbd28fe415d64266fc22a46473dd6bc";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-rXqT8TNAV+BZc8DWRyv/XvTSgH7PcFCDGs+d1g+jJx8=";
+      sha256 = "sha256-1Vop+GS9scuyxcY9iFs0yqDCOEMu3AQdphqJu9PPwEA=";
     };
-    date = "2026-12-26";
+    date = "2026-12-27";
   };
   eternalJukeboxSrc = {
     pname = "eternalJukeboxSrc";
