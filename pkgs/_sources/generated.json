@@ -381,7 +381,7 @@
     },
     "officialSrc": {
         "cargoLock": null,
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "extract": null,
         "name": "officialSrc",
         "passthru": null,
@@ -391,13 +391,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "9f34fe069e42510d23d9bbd0b66f86d92d708a2b",
-            "sha256": "sha256-5ilLzel9k/XEJ1dCqVEsXfczhASmtnRoRgaS65x4zVU=",
+            "rev": "4bd44494d80b94b0d1613a9bf125c40bdbb0b5f8",
+            "sha256": "sha256-AouMpVZh1Y89h8FQShxJtNNDDiM1N0eEkBlgO4I5USY=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/spicetify/cli"
         },
-        "version": "9f34fe069e42510d23d9bbd0b66f86d92d708a2b"
+        "version": "4bd44494d80b94b0d1613a9bf125c40bdbb0b5f8"
     },
     "officialThemes": {
         "cargoLock": null,
