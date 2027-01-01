@@ -162,17 +162,17 @@
   };
   hidePodcastsSrc = {
     pname = "hidePodcastsSrc";
-    version = "42fef151ee4b48bdf837820478bcb560716d47a2";
+    version = "97e1d58fe6e77b170862b923bad974eaeb37e47e";
     src = fetchgit {
       url = "https://github.com/theRealPadster/spicetify-hide-podcasts";
-      rev = "42fef151ee4b48bdf837820478bcb560716d47a2";
+      rev = "97e1d58fe6e77b170862b923bad974eaeb37e47e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-O0lONOvxBd2LOi/DjOJCFCsKqgLeNu54eKZDaJArGwQ=";
+      sha256 = "sha256-T40BVRWDIptf71MZcAE9leKLlN3nPKGeUOTxXUESvdM=";
     };
-    date = "2026-12-02";
+    date = "2027-01-01";
   };
   historySrc = {
     pname = "historySrc";
@@ -246,17 +246,17 @@
   };
   nameThatTuneSrc = {
     pname = "nameThatTuneSrc";
-    version = "0870a61457d3a935b2ef53783f8576c01f5cd921";
+    version = "f9fba62671885a00b6bce75ae112671b351273b4";
     src = fetchgit {
       url = "https://github.com/theRealPadster/name-that-tune";
-      rev = "0870a61457d3a935b2ef53783f8576c01f5cd921";
+      rev = "f9fba62671885a00b6bce75ae112671b351273b4";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-ZkyttDeDh5aqZZfOJQAb8c3pMRMp3P75xs0WhDbONsc=";
+      sha256 = "sha256-YMjMHMug8BTj0uTY9BfG/g5pJTX0DVnBOzCf42IO0co=";
     };
-    date = "2026-12-01";
+    date = "2027-01-01";
   };
   nordSrc = {
     pname = "nordSrc";
